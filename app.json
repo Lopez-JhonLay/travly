@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "triply",
-    "slug": "triply",
+    "name": "travly",
+    "slug": "travly",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "triply",
+    "scheme": "travly",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"

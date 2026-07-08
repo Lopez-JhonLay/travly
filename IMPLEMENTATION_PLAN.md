@@ -1,9 +1,9 @@
-# Triply — Implementation Plan (v1)
+# Travly — Implementation Plan (v1)
 
 ## Project Structure
 
 ```
-triply/
+travly/
 ├── src/
 │   ├── app/                          # Expo Router pages
 │   │   ├── _layout.tsx               # Root layout (ClerkProvider + QueryClientProvider)
@@ -11,9 +11,10 @@ triply/
 │   │   ├── (auth)/
 │   │   │   └── _layout.tsx           # Auth group layout
 │   │   ├── (tabs)/
-│   │   │   ├── _layout.tsx           # Tab layout (Home + My Trips)
+│   │   │   ├── _layout.tsx           # Tab layout (Home + My Trips + Profile)
 │   │   │   ├── home.tsx              # Home screen with hero, search, popular, past trips
-│   │   │   └── trips.tsx             # My trips list
+│   │   │   ├── trips.tsx             # My trips list
+│   │   │   └── profile.tsx           # Profile screen with settings
 │   │   ├── destination/
 │   │   │   └── [id].tsx              # Destination detail + generate trip form
 │   │   ├── trip/
