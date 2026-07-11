@@ -42,7 +42,8 @@
           "organization": "jhon-lay-lopez",
           "project": "travly"
         }
-      ]
+      ],
+      "@sentry/react-native"
     ],
     "experiments": {
       "typedRoutes": true,
