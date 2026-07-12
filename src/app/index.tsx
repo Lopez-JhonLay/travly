@@ -1,6 +1,6 @@
 import { useAuth } from '@clerk/expo';
 import { Redirect, router } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Alert, Pressable, Text, View } from 'react-native';
 
 export default function Index() {
   const { isSignedIn, isLoaded, signOut } = useAuth();
@@ -9,8 +9,12 @@ export default function Index() {
   if (!isSignedIn) return <Redirect href="/(auth)/sign-in" />;
 
   const handleSignOut = async () => {
-    await signOut();
-    router.replace('/(auth)/sign-in');
+    try {
+      await signOut();
+      router.replace('/(auth)/sign-in');
+    } catch {
+      Alert.alert('Sign out failed', 'Please try again.');
+    }
   };
 
   return (

@@ -42,7 +42,7 @@ export default function SignInScreen() {
             Plan your perfect{'\n'}trip with AI
           </Text>
           <Text className="mt-4 text-center text-[20px] font-medium leading-7 text-white/70">
-            Continuing shot of trip with AI
+            Continue planning your trip with AI
           </Text>
           <Pressable
             accessibilityRole="button"
@@ -67,12 +67,12 @@ export default function SignInScreen() {
                 d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"
               />
             </Svg>
-            <Text className="text-[21px] font-semibold leading-7 text-gray-800">Continue with Google</Text>
+            <Text className="text-[21px] font-semibold leading-7 text-gray-800 ml-2">Continue with Google</Text>
           </Pressable>
           <Text className="mt-5 max-w-[320px] text-center text-[13px] leading-5 text-white/60">
             By continuing, you agree to our{'\n'}
-            <Text className="text-white/70 underline">Terms of Service</Text> and{' '}
-            <Text className="text-white/70 underline">Privacy Policy</Text>
+            <Text className="text-blue-300/70 underline">Terms of Service</Text> and{' '}
+            <Text className="text-blue-300/70 underline">Privacy Policy</Text>
           </Text>
         </View>
       </View>
