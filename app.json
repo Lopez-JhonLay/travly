@@ -43,7 +43,10 @@
           "project": "travly"
         }
       ],
-      "@sentry/react-native"
+      "@sentry/react-native",
+      "@clerk/expo",
+      "expo-secure-store",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
